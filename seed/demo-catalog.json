@@ -1,0 +1,155 @@
+{
+  "source": "Daraz Bangladesh listings (demo copies of titles, prices, and images)",
+  "fetchedAt": "2026-11-30T15:58:00.584Z",
+  "sellers": [
+    {
+      "id": "seller-sylhet-garden",
+      "email": "sylhet@lumina.local",
+      "name": "Rafiq Hossain",
+      "shopName": "Sylhet Garden Co.",
+      "shopDescription": "Hand-picked Sylhet tea and wildflower honey from small family gardens."
+    },
+    {
+      "id": "seller-rangpur-spice",
+      "email": "rangpur@lumina.local",
+      "name": "Nasrin Akter",
+      "shopName": "Rangpur Spice Mart",
+      "shopDescription": "Golden turmeric and village-style pickles, ground and jarred in small batches."
+    },
+    {
+      "id": "seller-handloom",
+      "email": "handloom@lumina.local",
+      "name": "Saiful Islam",
+      "shopName": "Handloom Bazaar",
+      "shopDescription": "Jute bags and hand-finished tableware from local artisans."
+    }
+  ],
+  "products": [
+    {
+      "id": "sylhet-tea-1",
+      "sellerId": "seller-sylhet-garden",
+      "name": "Original Sylhet's Green Tea - Export Quality- 200 GM",
+      "category": "Pantry",
+      "unit": "piece",
+      "price": 575,
+      "rating": 4.5,
+      "stock": 25,
+      "image": "/images/products/sylhet-tea-1.jpg",
+      "darazItemId": "164786746",
+      "searchQuery": "green tea sylhet",
+      "darazReviews": 151
+    },
+    {
+      "id": "sylhet-tea-2",
+      "sellerId": "seller-sylhet-garden",
+      "name": "Original Sylhet's Green Tea - Export Quality 400 GM",
+      "category": "Pantry",
+      "unit": "piece",
+      "price": 549,
+      "rating": 4.1,
+      "stock": 25,
+      "image": "/images/products/sylhet-tea-2.jpg",
+      "darazItemId": "168192453",
+      "searchQuery": "green tea sylhet",
+      "darazReviews": 59
+    },
+    {
+      "id": "honey-1",
+      "sellerId": "seller-sylhet-garden",
+      "name": "Pure and Chemical Free Mustard Flower Honey (1kg)",
+      "category": "Pantry",
+      "unit": "piece",
+      "price": 649,
+      "rating": 4.5,
+      "stock": 25,
+      "image": "/images/products/honey-1.png",
+      "darazItemId": "184106592",
+      "searchQuery": "pure honey",
+      "darazReviews": 2153
+    },
+    {
+      "id": "turmeric-1",
+      "sellerId": "seller-rangpur-spice",
+      "name": "Karkuma Organic Turmeric Immune Booster 80 gm",
+      "category": "Pantry",
+      "unit": "piece",
+      "price": 360,
+      "rating": 4.8,
+      "stock": 25,
+      "image": "/images/products/turmeric-1.jpg",
+      "darazItemId": "316634846",
+      "searchQuery": "turmeric powder",
+      "darazReviews": 980
+    },
+    {
+      "id": "turmeric-2",
+      "sellerId": "seller-rangpur-spice",
+      "name": "Rongon Herbals Wild Turmeric Powder 75 gm",
+      "category": "Pantry",
+      "unit": "piece",
+      "price": 276,
+      "rating": 4.8,
+      "stock": 25,
+      "image": "/images/products/turmeric-2.png",
+      "darazItemId": "113240197",
+      "searchQuery": "turmeric powder",
+      "darazReviews": 768
+    },
+    {
+      "id": "pickle-1",
+      "sellerId": "seller-rangpur-spice",
+      "name": "Burmese Mango Pickle - 10 Packet",
+      "category": "Pantry",
+      "unit": "piece",
+      "price": 204,
+      "rating": 4.7,
+      "stock": 25,
+      "image": "/images/products/pickle-1.jpg",
+      "darazItemId": "223483475",
+      "searchQuery": "mango pickle",
+      "darazReviews": 310
+    },
+    {
+      "id": "jute-bag-1",
+      "sellerId": "seller-handloom",
+      "name": "Jute Fabric eco frindly home made Lunch / tiffin Carrying Bag with soft handle",
+      "category": "Textiles",
+      "unit": "piece",
+      "price": 177,
+      "rating": 4.5,
+      "stock": 25,
+      "image": "/images/products/jute-bag-1.jpg",
+      "darazItemId": "320461820",
+      "searchQuery": "jute bag",
+      "darazReviews": 123
+    },
+    {
+      "id": "jute-bag-2",
+      "sellerId": "seller-handloom",
+      "name": "Jute Shopping/Tote Bag, Natural & Black, (14\"x16\"), 1 Pcs",
+      "category": "Textiles",
+      "unit": "piece",
+      "price": 235,
+      "rating": 4.6,
+      "stock": 25,
+      "image": "/images/products/jute-bag-2.jpg",
+      "darazItemId": "421106145",
+      "searchQuery": "jute bag",
+      "darazReviews": 46
+    },
+    {
+      "id": "tea-cup-1",
+      "sellerId": "seller-handloom",
+      "name": "Ceramic coffee mug colorful tea cup Drinking mug",
+      "category": "Tableware",
+      "unit": "piece",
+      "price": 135,
+      "rating": 4.8,
+      "stock": 25,
+      "image": "/images/products/tea-cup-1.jpg",
+      "darazItemId": "417893338",
+      "searchQuery": "ceramic tea cup",
+      "darazReviews": 118
+    }
+  ]
+}

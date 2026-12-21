@@ -1,0 +1,14 @@
+{
+  "name": "lumina-market",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A locally runnable e-commerce MVP for thoughtful everyday goods.",
+  "scripts": {
+    "start": "node server.js",
+    "resize-images": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/resize-product-images.ps1",
+    "test": "node scripts/smoke-test.js && node scripts/check-imports.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
